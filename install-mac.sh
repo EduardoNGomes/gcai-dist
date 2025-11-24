@@ -22,5 +22,5 @@ echo "🔧 Installing gcai to $INSTALL_PATH..."
 sudo cp "$FILE" "$INSTALL_PATH"
 sudo chmod 755 "$INSTALL_PATH"
 
+rm -rf "$FILE"
 echo "✅ gcai installed successfully!"
-echo "▶ Run: gcai --help"

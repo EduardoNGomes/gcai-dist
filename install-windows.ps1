@@ -21,7 +21,9 @@ if (Test-Path $Target) {
 }
 
 Copy-Item $File $Target -Force
+Remove-Item $File -Force
 Write-Output "✔ Installation complete!"
+
 
 # Add to PATH if missing
 if (-not ($env:Path -like "*$InstallPath*")) {

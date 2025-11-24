@@ -19,5 +19,6 @@ else
     sudo chmod 755 "$INSTALL_PATH"
 fi
 
+rm -rf "$FILE"
 echo "✔ Installation complete!"
 
