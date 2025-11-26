@@ -46,17 +46,19 @@ gcai
 ## flags
 
 - `-e`: edit commit message before committing(only on current message)
-- `--config`: edit all configs on gcai
+- `-o`:Show commit message without commit
 
 ## Configuration
 
 The first time you run GCAI, it will create a configuration file at `~/.config/gcai/config.json`. You will need to add your Gemini API key to this file.
 
-You can also use the `-config` flag to re-configure your API key.
+You can also use the `--config` flag to re-configure your API key.
+- `--config`: edit all configs on gcai
 
 ## Configuration Options
 
 - `--edit=<false|true>`: edit commit message before committing (default: false)
+- `--agent<gemini|openai>`: use openai or gemini api agent (default: gemini)
 
 
 
