@@ -46,7 +46,7 @@ gcai
 ## flags
 
 - `-e`: edit commit message before committing(only on current message)
-- `-config`: edit all configs on gcai
+- `--config`: edit all configs on gcai
 
 ## Configuration
 
@@ -56,7 +56,7 @@ You can also use the `-config` flag to re-configure your API key.
 
 ## Configuration Options
 
-- `-edit=<false|true>`: edit commit message before committing (default: false)
+- `--edit=<false|true>`: edit commit message before committing (default: false)
 
 
 
